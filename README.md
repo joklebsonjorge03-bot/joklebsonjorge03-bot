@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Joklebson Jorge 👋
 
-<!--
-**joklebsonjorge03-bot/joklebsonjorge03-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python developer in training, focused on automation and business solutions.
+Former operations manager: I helped build a new branch that grew to 15 employees.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### FinanceControl
+Financial control web app for small businesses (Python, Streamlit, SQLite, Pandas, Plotly).
+[Live demo](https://financecontrol-vr.streamlit.app/) | [Code](https://github.com/joklebsonjorge03-bot/financecontrol) | [Video](https://youtu.be/wazdhC0vscg)
+
+### Excel Report Automation
+Merges multiple Excel spreadsheets and generates a summary report.
+[Live demo](https://excel-report-automation-junte-planilhas.streamlit.app/) | [Code](https://github.com/joklebsonjorge03-bot/excel-report-automation)
+
+## Skills
+Python, Pandas, Streamlit, SQLite, process automation
+
+## Contact
+Email: joklebsonjorge03@gmail.com
